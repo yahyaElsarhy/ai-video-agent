@@ -1,0 +1,47 @@
+# ── Python ──────────────────────────────────────────────
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.pyc
+.Python
+
+# ── Virtual Environments ─────────────────────────────────
+venv/
+my_venv/
+.venv/
+env/
+ENV/
+
+# ── Environment Variables ────────────────────────────────
+.env
+.env.*
+!.env.example
+
+# ── Project Outputs ──────────────────────────────────────
+outputs/
+video_project_outputs/
+
+# ── HuggingFace Cache ────────────────────────────────────
+.cache/
+~/.cache/huggingface/
+
+# ── Jupyter / IPython ────────────────────────────────────
+.ipynb_checkpoints/
+*.ipynb
+
+# ── OS Files ─────────────────────────────────────────────
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# ── IDE ──────────────────────────────────────────────────
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# ── Tests / Coverage ─────────────────────────────────────
+.pytest_cache/
+.coverage
+htmlcov/
